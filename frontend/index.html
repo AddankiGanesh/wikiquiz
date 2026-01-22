@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiQuiz Pro | AI-Powered Wikipedia Quiz Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="container">
+            <div class="logo">
+                <span class="icon">🎓</span>
+                <h1>WikiQuiz<span>Pro</span></h1>
+            </div>
+            <nav class="tabs">
+                <button class="tab active" data-tab="generateTab">Generate Quiz</button>
+                <button class="tab" data-tab="historyTab" id="refreshHistory">Past Quizzes</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="generateTab" class="tab-content active">
+            <div class="glass-card hero-card">
+                <h2>Transform Wikipedia into a Quiz</h2>
+                <p>Enter any Wikipedia URL to generate a custom AI quiz grounded in the article text.</p>
+                <div class="input-group">
+                    <input type="text" id="url" placeholder="https://en.wikipedia.org/wiki/Artificial_intelligence" autocomplete="off">
+                    <button id="generateBtn">
+                        <span class="btn-text">Generate Quiz</span>
+                        <div class="loader hidden"></div>
+                    </button>
+                </div>
+                <div id="error" class="error-banner hidden"></div>
+            </div>
+
+            <div id="result" class="result-container">
+                <!-- Dynamically populated -->
+            </div>
+        </section>
+
+        <section id="historyTab" class="tab-content">
+            <div class="glass-card history-card">
+                <h2>Generated Quiz History</h2>
+                <div class="table-container">
+                    <table id="historyTable">
+                        <thead>
+                            <tr>
+                                <th>Article Title</th>
+                                <th>URL</th>
+                                <th>Generated At</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Dynamically populated -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Details Modal -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content glass-modal">
+            <header class="modal-header">
+                <h2 id="modalTitle">Article Details</h2>
+                <button id="modalClose" class="close-btn">&times;</button>
+            </header>
+            <div id="modalBody" class="modal-body">
+                <!-- Content -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 WikiQuiz Pro | AI-Powered by Gemini & LangChain</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

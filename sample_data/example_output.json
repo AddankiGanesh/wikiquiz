@@ -1,0 +1,47 @@
+{
+  "id": "uuid-v4-string",
+  "url": "https://en.wikipedia.org/wiki/Berlin",
+  "title": "Berlin",
+  "summary": "Berlin is the capital and largest city of Germany...",
+  "key_entities": {
+    "people": [
+      "Adolf Hitler",
+      "Friedrich II"
+    ],
+    "organizations": [
+      "European Union",
+      "United Nations"
+    ],
+    "locations": [
+      "Berlin",
+      "Germany",
+      "Spree River"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "History",
+      "content": "Berlin was founded in the 13th century..."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "In which century was Berlin founded?",
+      "options": {
+        "A": "10th",
+        "B": "13th",
+        "C": "15th",
+        "D": "18th"
+      },
+      "answer": "B",
+      "explanation": "According to the text, Berlin was founded in the 13th century (Section: History).",
+      "difficulty": "easy"
+    }
+  ],
+  "related_topics": [
+    "Germany",
+    "Prussia",
+    "Brandenburg Gate"
+  ],
+  "created_at": "2024-03-20T12:00:00Z"
+}
